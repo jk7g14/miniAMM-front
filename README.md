@@ -59,3 +59,7 @@ The optional environment variable `NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID` sets th
 ## Background
 
 Built in September 2025 as part of the Hell Month Cohort 1 course.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
